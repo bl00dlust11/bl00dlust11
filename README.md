@@ -1,4 +1,4 @@
-## Hi there 👋
+hello guys it’s me
 
 <!--
 **bl00dlust11/bl00dlust11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

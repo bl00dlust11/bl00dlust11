@@ -3,7 +3,7 @@
 
 
 
-![typing](https://readme-typing-svg.demolab.com?font=Special+Elite&color=FFFFFF&duration=7000&lines=hold+me…;hold+me+im+your+bunny!;Tell+me+im+not+funny!;tell+me+im+legit!!)
+![typing](https://readme-typing-svg.demolab.com?font=Special+Elite&color=FFFFFF&duration=4000&lines=hold+me…;hold+me+im+your+bunny!;Tell+me+im+not+funny!;tell+me+im+legit!!)
 <br />
 <sub>any pronouns . preferably he . him</sub>
 <br />
